@@ -1,0 +1,52 @@
+name: busboss
+description: BusBoss - Bus Company Management Simulation Game
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.9
+  go_router: ^12.1.3
+  supabase_flutter: ^1.10.25
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.1
+  google_mobile_ads: ^3.0.0
+  cached_network_image: ^3.3.0
+  video_player: ^2.8.1
+  chewie: ^1.7.4
+  image_picker: ^1.0.4
+  uuid: ^4.2.1
+  intl: ^0.18.1
+  json_annotation: ^4.8.1
+  equatable: ^2.0.5
+  http: ^1.1.0
+  flutter_secure_storage: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  hive_generator: ^2.0.1
+  mockito: ^5.4.4
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/icons/
+    - assets/images/buses/
+    - assets/images/routes/
+    - assets/videos/
+    - assets/videos/previews/
+    - assets/videos/tutorials/
+    - assets/fonts/
